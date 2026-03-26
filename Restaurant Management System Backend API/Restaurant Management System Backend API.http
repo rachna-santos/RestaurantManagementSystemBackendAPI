@@ -1,0 +1,6 @@
+@Restaurant_Management_System_Backend_API_HostAddress = http://localhost:5083
+
+GET {{Restaurant_Management_System_Backend_API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
